@@ -1,5 +1,12 @@
 # VESTIGE — Give Technology a Second Life
 
+React · Java 21 / Spring Boot · PostgreSQL · H2 · Docker
+
+> **Demo availability (19 December 2026):** the Railway URL below currently returns a Not Found page. Until the deployment is restored, use the [local demo instructions](#run-locally) or view the [evaluation screenshots and presentation](#screenshots-and-visual-design). The earlier cloud verification is historical, not a claim of current availability.
+
+**Start here:** [Architecture](#how-the-system-works) · [Run locally](#run-locally) · [Verification and tests](#verification) · [Limitations](#current-limitations-and-next-steps)
+
+
 VESTIGE is a web application that helps people decide whether to repair or recycle an electronic device, arrange the next step with a vendor, and track the result. It provides separate portals for device owners, vendors, and administrators.
 
 **Submission materials:** [Detailed problem statement](PROBLEM_STATEMENT.md) · [14-slide presentation](docs/submission/VESTIGE_Evaluation_Presentation.pptx) · [GitHub repository](https://github.com/Jaswanth300/vestige)
